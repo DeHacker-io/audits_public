@@ -5,6 +5,7 @@
 ## Audit list
 | Project | Type | Audit Report | Release Date (YYYY-MM-DD) |
 |---|---|---|---|
+| Butter Bridge V3 | Bridge | [link](https://github.com/DeHacker-io/audits_public/blob/main/Butter%20Bridge%20V3.pdf) | 2026-11-29 |
 | Mapping Token V2 | Token | [link](https://github.com/DeHacker-io/audits_public/blob/main/MAPPING%20TOKEN%20%20(MAPO%20ERC20BEP20).pdf) | 2026-5-25 |
 | BigPump | Token | [link](https://github.com/DeHacker-io/audits_public/blob/main/BigPump.pdf) | 2025-11-20 |
 | DI | Ai | [link](https://github.com/DeHacker-io/audits_public/blob/main/DI.pdf) | 2025-09-20 |
